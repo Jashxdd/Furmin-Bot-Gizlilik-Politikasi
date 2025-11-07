@@ -1,0 +1,1 @@
+# Furmin-Bot-Gizlilik-Politikasi
